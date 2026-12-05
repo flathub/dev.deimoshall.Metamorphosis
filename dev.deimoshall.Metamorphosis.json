@@ -1,7 +1,7 @@
 {
     "app-id": "dev.deimoshall.Metamorphosis",
     "runtime": "org.gnome.Platform",
-    "runtime-version": "50",
+    "runtime-version": "51",
     "sdk": "org.gnome.Sdk",
     "sdk-extensions": [
         "org.freedesktop.Sdk.Extension.rust-stable"
@@ -87,8 +87,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/DeimosHall/Metamorphosis/releases/download/v0.7.0/metamorphosis-0.7.0.tar.xz",
-                    "sha256": "e62e016f3b7ec863432a09f6f3fd15986f29d6e0339b98d4332e63285d1ac4a7"
+                    "url": "https://github.com/DeimosHall/Metamorphosis/releases/download/v0.7.1/metamorphosis-0.7.1.tar.xz",
+                    "sha256": "642e3d0ccd3e08b20f99c24d2cbc3196b987b1549836f9bd3776789c3ff27cd7"
                 }
             ]
         }
